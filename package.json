@@ -1,0 +1,29 @@
+{
+  "name": "pi-pin-message",
+  "version": "1.0.0",
+  "description": "Pin and reread individual messages in pi and omp without changing the active conversation.",
+  "author": "William Belk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wbelk/pi-pin-message.git"
+  },
+  "keywords": ["pi-package", "omp", "pin-message", "bookmarks"],
+  "type": "module",
+  "files": ["pi/*.ts", "omp/*.ts", "shared/*.ts"],
+  "pi": {
+    "extensions": ["./pi/index.ts"]
+  },
+  "omp": {
+    "extensions": ["./omp/index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "@oh-my-pi/pi-tui": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": { "optional": true },
+    "@earendil-works/pi-tui": { "optional": true },
+    "@oh-my-pi/pi-tui": { "optional": true }
+  }
+}
